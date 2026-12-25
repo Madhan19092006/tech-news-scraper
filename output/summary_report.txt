@@ -1,0 +1,65 @@
+================================================================
+TECH NEWS SCRAPER - ANALYTICAL SUMMARY REPORT
+================================================================
+Generated At (UTC)       : 2026-12-25T17:16:22.921153+00:00
+
+DATASET OVERVIEW
+----------------------------------------------------------------
+Total Articles Extracted : 30
+Unique Domains           : 23
+Average Points           : 379.83 (n=29)
+Average Comments         : 149.76 (n=29)
+
+HIGHEST-POINT ARTICLE
+----------------------------------------------------------------
+Title                    : Open-source AI backers are organizing for a Washington fight
+Points                   : 1831
+Comments                 : 641
+Domain                   : semafor.com
+Rank                     : 8
+URL                      : https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight
+
+EXECUTION METRICS
+----------------------------------------------------------------
+Pages Requested          : 1
+Pages Succeeded          : 1
+Scraping Execution Time  : 1.7081 seconds
+Failed Request Count     : 0
+Retries Performed        : 0
+Blocked by robots.txt    : No
+Challenge Detected       : No
+
+DATA QUALITY & CLEANING
+----------------------------------------------------------------
+Raw Rows Parsed          : 30
+Dropped (Missing Title)  : 0
+Dropped (Invalid URL)    : 0
+Dropped (Duplicates)     : 0
+Valid Records Saved      : 30
+
+DOMAIN-WISE ARTICLE COUNT
+----------------------------------------------------------------
+  news.ycombinator.com                   5
+  twitter.com                            3
+  github.com                             2
+  calif.io                               1
+  codewithrails.com                      1
+  codon.org.uk                           1
+  cohere.com                             1
+  crypto.news                            1
+  gist.github.com                        1
+  grugbrain.dev                          1
+  hol.org                                1
+  inference.coop                         1
+  jeffgeerling.com                       1
+  kfc.co.jp                              1
+  nithinbekal.com                        1
+  nixos.org                              1
+  openwall.com                           1
+  perplexity.ai                          1
+  remote-mcp.com                         1
+  reuters.com                            1
+  science.org                            1
+  semafor.com                            1
+  ycombinator.com                        1
+================================================================

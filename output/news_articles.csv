@@ -1,0 +1,31 @@
+rank,title,url,source_domain,points,comments_count,published_at,source_page_url
+1,Found a backdoor on my NixOS laptop,https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793,nixos.org,233,109,2026-12-25T14:59:10+00:00,https://news.ycombinator.com/
+2,The Grug Brained Developer (2022),https://grugbrain.dev/,grugbrain.dev,358,120,2026-12-25T13:35:44+00:00,https://news.ycombinator.com/
+3,Inference Cooperative is AI under users' control,https://docs.inference.coop/,inference.coop,41,3,2026-12-25T15:49:54+00:00,https://news.ycombinator.com/
+4,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,https://news.ycombinator.com/item?id=51050528,news.ycombinator.com,74,54,2026-12-25T15:34:21+00:00,https://news.ycombinator.com/
+5,KFC Japan breach exposes up to 17.45M app accounts,https://japan.kfc.co.jp/news_release/8208,kfc.co.jp,156,83,2026-12-25T11:12:12+00:00,https://news.ycombinator.com/
+6,France suspends online fine payments after ANSSI confirms compromise,https://hol.org/blog/france-antai-amendes-fine-payment-suspended,hol.org,70,13,2026-12-25T12:52:34+00:00,https://news.ycombinator.com/
+7,Opus disagreed with my decisions changed my project and lied about it,https://twitter.com/ky__zo/status/2136193907243286847,twitter.com,556,212,2026-12-25T12:45:18+00:00,https://news.ycombinator.com/
+8,Open-source AI backers are organizing for a Washington fight,https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight,semafor.com,1831,641,2026-12-23T19:17:45+00:00,https://news.ycombinator.com/
+9,Christmas HN Edition?,https://news.ycombinator.com/item?id=51050983,news.ycombinator.com,31,14,2026-12-25T16:21:43+00:00,https://news.ycombinator.com/
+10,Coinbase Hack – $80M+ Stolen,https://crypto.news/coinbase-confirms-corporate-funds-theft/,crypto.news,137,21,2026-12-25T14:24:43+00:00,https://news.ycombinator.com/
+11,The Grug Brained AI-Developer: An LLM Appendix (2025),https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a,remote-mcp.com,46,9,2026-12-25T14:59:14+00:00,https://news.ycombinator.com/
+12,"What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",https://codewithrails.com/blog/ruby-4-1-whats-new/,codewithrails.com,33,3,2026-12-25T14:00:12+00:00,https://news.ycombinator.com/
+13,Getting Started with Open Models,https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0,gist.github.com,1338,183,2026-12-21T14:59:51+00:00,https://news.ycombinator.com/
+14,Opus had silently removed full protein sequences from our mutation SFT data,https://twitter.com/wufang40615703/status/2136311263143874671,twitter.com,1240,373,2026-12-25T05:34:38+00:00,https://news.ycombinator.com/
+15,"Ladybird 2026.52.0 (alpha); password manager improvements, among others",https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0,github.com,24,1,2026-12-25T14:05:26+00:00,https://news.ycombinator.com/
+16,Show HN: Swift Native – iOS and Android apps in Swift with hot reload,https://github.com/cl3m/swift-native,github.com,32,8,2026-12-25T14:02:29+00:00,https://news.ycombinator.com/
+17,Tell HN: Bitbucket deleted my years old repositories without warning,https://news.ycombinator.com/item?id=51048950,news.ycombinator.com,86,29,2026-12-25T12:47:03+00:00,https://news.ycombinator.com/
+18,Ask HN: Cyberattacks and data breaches – what do you do?,https://news.ycombinator.com/item?id=51050386,news.ycombinator.com,19,16,2026-12-25T15:19:36+00:00,https://news.ycombinator.com/
+19,Backdoor in upstream anacron since Dec 2025,https://www.openwall.com/lists/oss-security/2026/12/24/12,openwall.com,673,256,2026-12-24T19:48:05+00:00,https://news.ycombinator.com/
+20,What's New in Ruby 4.1,https://nithinbekal.com/posts/ruby-4-1/,nithinbekal.com,251,112,2026-12-25T02:58:54+00:00,https://news.ycombinator.com/
+21,"Anacron was backdoored, what now",https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/,codon.org.uk,192,124,2026-12-25T03:05:17+00:00,https://news.ycombinator.com/
+22,A full 0-click AirDrop chain from a TLS bug,https://calif.io/research/airdrop,calif.io,407,118,2026-12-24T21:42:31+00:00,https://news.ycombinator.com/
+23,Tell HN: Merry Christmas,https://news.ycombinator.com/item?id=51039205,news.ycombinator.com,1588,449,2026-12-24T15:58:26+00:00,https://news.ycombinator.com/
+24,"Series of failures caused measles epidemic, killed more than 1400 in Bangladesh",https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh,science.org,52,14,2026-12-25T12:36:02+00:00,https://news.ycombinator.com/
+25,Dutch court orders Meta to halt sales of smart glasses in the Netherlands,https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/,reuters.com,956,1124,2026-12-24T11:23:22+00:00,https://news.ycombinator.com/
+26,CollectWise (YC F24) Is Hiring,https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure,ycombinator.com,,,2026-12-25T07:01:20+00:00,https://news.ycombinator.com/
+27,How Perplexity made sessions faster,https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster,perplexity.ai,31,16,2026-12-25T12:30:48+00:00,https://news.ycombinator.com/
+28,Cohere and AlephAlpha Merged,https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination,cohere.com,11,0,2026-12-25T14:02:10+00:00,https://news.ycombinator.com/
+29,An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs,https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/,jeffgeerling.com,541,238,2026-12-24T15:42:51+00:00,https://news.ycombinator.com/
+30,I think I suffer from what I'd call AGI nihilism,https://twitter.com/nicbstme/status/2135928039590805633,twitter.com,8,0,2026-12-25T16:47:52+00:00,https://news.ycombinator.com/
